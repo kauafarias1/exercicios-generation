@@ -1,7 +1,7 @@
 import redline from 'readline-sync'
 
-let salario = 10000.00;
-let abono = 1000.00;
+let salario;
+let abono;
 let novoSalario;
 
 salario = redline.questionInt("Digite o salario: ");
